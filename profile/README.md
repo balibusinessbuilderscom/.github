@@ -37,6 +37,7 @@ We build and maintain open-source tools for anyone doing business in Indonesia:
 | [Indonesia Tax Calculator](https://github.com/balibusinessbuilderscom/indonesia-tax-calculator) | Property tax, income tax, withholding tax & treaty benefit estimator |
 | [PMA Cost Calculator](https://github.com/balibusinessbuilderscom/pma-cost-calculator) | Estimate the full cost of forming a foreign-owned company |
 | [IDR/USD Converter](https://github.com/balibusinessbuilderscom/idr-usd-converter) | Currency converter with Bali property prices & cost of living context |
+| [Free Business Reports](https://reports.balibusinessbuilders.com) | Indonesia market data, visa stats & business setup guides — updated regularly |
 
 All tools are free, open-source, and run entirely in your browser — no accounts, no tracking.
 
